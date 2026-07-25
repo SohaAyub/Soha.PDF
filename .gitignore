@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Application data
+database.db
+uploads/
+converted/
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+.DS_Store
